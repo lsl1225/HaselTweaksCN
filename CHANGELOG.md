@@ -1,5 +1,27 @@
 # Changelog
 
+## [50.0.6] (2026-12-01)
+
+Update for Patch 7.58 HotFix 1.
+
+## [50.0.5] (2026-11-23)
+
+### Enhanced Login/Logout
+
+- **Fixed:** When playing an emote, an incorrect voice may be used. This was caused by an outdated field offset in ClientStructs.
+
+## [50.0.4] (2026-11-11)
+
+### HaselTweaks
+
+- Updated ClientStructs for Patch 7.58.
+
+## [50.0.3] (2026-10-29)
+
+### Hide MSQ Complete
+
+- **Added:** The tweak now also checks if you have access to the expansion required for the next Main Scenario Quest. (Thanks to @alydevs)
+
 ## [50.0.2] (2026-09-17)
 
 ### HaselTweaks
@@ -2784,7 +2806,11 @@ Refreshes the material list and recipe tree when you've crafted or gathered an i
 
 Opens duty finder for the duty you clicked on in the Wondrous Tails Journal.
 
-[unreleased]: https://github.com/Haselnussbomber/HaselTweaks/compare/v50.0.2...main
+[unreleased]: https://github.com/Haselnussbomber/HaselTweaks/compare/v50.0.6...main
+[50.0.6]: https://github.com/Haselnussbomber/HaselTweaks/compare/v50.0.5...v50.0.6
+[50.0.5]: https://github.com/Haselnussbomber/HaselTweaks/compare/v50.0.4...v50.0.5
+[50.0.4]: https://github.com/Haselnussbomber/HaselTweaks/compare/v50.0.3...v50.0.4
+[50.0.3]: https://github.com/Haselnussbomber/HaselTweaks/compare/v50.0.2...v50.0.3
 [50.0.2]: https://github.com/Haselnussbomber/HaselTweaks/compare/v50.0.1...v50.0.2
 [50.0.1]: https://github.com/Haselnussbomber/HaselTweaks/compare/v50.0.0...v50.0.1
 [50.0.0]: https://github.com/Haselnussbomber/HaselTweaks/compare/v49.4.2...v50.0.0
